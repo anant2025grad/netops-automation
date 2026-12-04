@@ -32,4 +32,25 @@ def check_ping(ip):
             'error': str(error)
         }
 
-    
+
+def check_port(ip, port):
+    start_time = time.perf_counter()
+
+    try:
+        with socket.create_connection((ip, port), timeout=2):
+            elapsed = (time.perf_counter() - start_time) * 1000
+
+            return {
+                'port': port,
+                'reachable': True,
+                'connection_time_ms': round(elapsed, 2),
+                'error': None
+            }
+
+    except OSError as error:
+        return {
+            'port': port,
+            'reachable': False,
+            'connection_time_ms': None,
+            'error': str(error)
+        }
