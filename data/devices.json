@@ -1,0 +1,51 @@
+[
+  {
+    "hostname": "RTR-01",
+    "ip":  "192.168.1.1",
+    "type": "router",
+    "critical": true,
+    "config_file": "configs/router01.conf",
+    "ports": [22]
+  },
+  {
+    "hostname": "SW-01",
+    "ip": "192.168.1.2",
+    "type": "switch",
+    "critical": true,
+    "config_file": "configs/switch01.conf",
+    "ports": [22]
+  },
+  {
+    "hostname": "SW-02",
+    "ip": "192.168.1.3",
+    "type": "switch",
+    "critical": false,
+    "config_file": "configs/switch02.conf",
+    "ports": [22]
+  },
+  {
+    "hostname": "FW-01",
+    "ip": "192.168.1.254",
+    "type": "firewall",
+    "critical": true,
+    "config_file": "configs/firewall01.conf",
+    "ports": [22]
+  },
+  {
+    "hostname": "SRV-01",
+    "ip": "192.168.1.10",
+    "type": "server",
+    "critical": true,
+    "config_file": "configs/server01.conf",
+    "ports": [22, 80, 443]
+  },
+  {
+    "hostname": "SRV-02",
+    "ip": "192.168.1.11",
+    "type": "server",
+    "critical": true,
+    "config_file": "configs/server02.conf",
+    "ports": [22, 5432]
+  }
+
+]
