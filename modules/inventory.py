@@ -3,8 +3,8 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-def load_devices():
-    inventory_path = BASE_DIR / "data" / "devices.json"
+def load_devices(filename='devices.json'):
+    inventory_path = BASE_DIR / "data" / filename
 
     with open(inventory_path, "r") as f:
         devices = json.load(f)

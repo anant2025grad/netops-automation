@@ -1,0 +1,23 @@
+[
+    {
+        "hostname": "LOCAL-WEB-01",
+        "ip": "127.0.0.1",
+        "type": "server",
+        "critical": true,
+        "ports": [8000]
+    },
+    {
+        "hostname": "LOCAL-WEB-02",
+        "ip": "127.0.0.1",
+        "type": "server",
+        "critical": false,
+        "ports": [8000, 8001]
+    },
+    {
+        "hostname": "LOCAL-DB-01",
+        "ip": "127.0.0.1",
+        "type": "server",
+        "critical": true,
+        "ports": [5432]
+    }
+]

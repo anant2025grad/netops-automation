@@ -1,0 +1,68 @@
+[
+    {
+        "hostname": "LOCAL-WEB-01",
+        "ip": "127.0.0.1",
+        "type": "server",
+        "critical": true,
+        "status": "ONLINE",
+        "ping": {
+            "reachable": true,
+            "error": null
+        },
+        "ports": [
+            {
+                "port": 8000,
+                "reachable": true,
+                "connection_time_ms": 3.28,
+                "error": null
+            }
+        ],
+        "timestamp": "2026-12-04T04:06:58.267427+00:00"
+    },
+    {
+        "hostname": "LOCAL-WEB-02",
+        "ip": "127.0.0.1",
+        "type": "server",
+        "critical": false,
+        "status": "DEGRADED",
+        "ping": {
+            "reachable": true,
+            "error": null
+        },
+        "ports": [
+            {
+                "port": 8000,
+                "reachable": true,
+                "connection_time_ms": 12.44,
+                "error": null
+            },
+            {
+                "port": 8001,
+                "reachable": false,
+                "connection_time_ms": null,
+                "error": "timed out"
+            }
+        ],
+        "timestamp": "2026-12-04T04:07:00.288885+00:00"
+    },
+    {
+        "hostname": "LOCAL-DB-01",
+        "ip": "127.0.0.1",
+        "type": "server",
+        "critical": true,
+        "status": "DEGRADED",
+        "ping": {
+            "reachable": true,
+            "error": null
+        },
+        "ports": [
+            {
+                "port": 5432,
+                "reachable": false,
+                "connection_time_ms": null,
+                "error": "timed out"
+            }
+        ],
+        "timestamp": "2026-12-04T04:07:02.308372+00:00"
+    }
+]
