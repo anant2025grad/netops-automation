@@ -28,3 +28,26 @@ def get_latest_backup(hostname):
         return None
 
     return backups[-1]
+
+def create_backup(device):
+    hostname = device['hostname']
+    config_path = BASE_DIR / device['config_file']
+
+    device_backup_dir = BACKUP_DIR / hostname
+
+    device_backup_dir.mkdir(
+        parents=True,
+        exist_ok=True
+    )
+
+    timestamp = datetime.now(timezone.utc).strftime(
+        '%Y-%m-%d_%H-%M-%S_%f'
+    )
+
+    backup_path = (
+        device_backup_dir / f'{timestamp}.conf'
+    )
+
+    shutil.copy2(config_path, backup_path)
+
+    return backup_path
