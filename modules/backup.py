@@ -137,3 +137,17 @@ def process_backup(device):
         result["error"] = str(error)
 
         return result
+
+def backup_network(devices):
+    results = []
+
+    for device in devices:
+        print(
+            f"processing config: "
+            f"{device['hostname']}..."
+        )
+
+        result = process_backup(device)
+        results.append(result)
+
+    return results
