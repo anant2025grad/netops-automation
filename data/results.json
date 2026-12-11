@@ -4,7 +4,7 @@
         "ip": "127.0.0.1",
         "type": "server",
         "critical": true,
-        "status": "ONLINE",
+        "status": "DEGRADED",
         "ping": {
             "reachable": true,
             "error": null
@@ -12,12 +12,12 @@
         "ports": [
             {
                 "port": 8000,
-                "reachable": true,
-                "connection_time_ms": 3.28,
-                "error": null
+                "reachable": false,
+                "connection_time_ms": null,
+                "error": "timed out"
             }
         ],
-        "timestamp": "2026-12-04T04:06:58.267427+00:00"
+        "timestamp": "2026-12-11T01:49:47.188696+00:00"
     },
     {
         "hostname": "LOCAL-WEB-02",
@@ -32,9 +32,9 @@
         "ports": [
             {
                 "port": 8000,
-                "reachable": true,
-                "connection_time_ms": 12.44,
-                "error": null
+                "reachable": false,
+                "connection_time_ms": null,
+                "error": "timed out"
             },
             {
                 "port": 8001,
@@ -43,7 +43,7 @@
                 "error": "timed out"
             }
         ],
-        "timestamp": "2026-12-04T04:07:00.288885+00:00"
+        "timestamp": "2026-12-11T01:49:51.208412+00:00"
     },
     {
         "hostname": "LOCAL-DB-01",
@@ -63,6 +63,6 @@
                 "error": "timed out"
             }
         ],
-        "timestamp": "2026-12-04T04:07:02.308372+00:00"
+        "timestamp": "2026-12-11T01:49:53.220057+00:00"
     }
 ]
